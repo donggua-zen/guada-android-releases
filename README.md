@@ -4,13 +4,13 @@
 
 ## 最新版本
 
-**v0.2.3**（versionCode 14，2026-12-29，ARM-only）
+**v0.2.4**（versionCode 15，2026-12-30，ARM-only）
 
-- APK：[GuaDa-0.2.3.apk](https://github.com/donggua-zen/guada-android-releases/releases/download/android-v0.2.3/GuaDa-0.2.3.apk)
-- 大小：63,320,137 字节
-- SHA-256：`ef69af899de0789d57f996481573eed351fbea97d06c8cb09051e1ca79d3e553`
-- 签名证书 SHA-256：`32:A2:5E:89:47:F5:6F:57:E6:30:D4:17:E3:15:34:D9:44:6E:80:B1:B3:0A:FD:C6:FD:73:94:CA:E2:01:69:FD`
-- 国内推荐下载：https://gitcode.com/donggua_sherlock/guada-android-releases/releases/download/android-v0.2.3/GuaDa-0.2.3.apk
+- APK：[GuaDa-0.2.4.apk](https://github.com/donggua-zen/guada-android-releases/releases/download/android-v0.2.4/GuaDa-0.2.4.apk)
+- 大小：63,386,269 字节
+- SHA-256：`d77ec5c273036d821817a857af8f5dc9c6c1712605c628b519f677a5204e3a45`
+- 国内推荐下载：https://gitcode.com/donggua_sherlock/guada-android-releases/releases/download/android-v0.2.4/GuaDa-0.2.4.apk
+
 
 - 官方更新接口：https://ai.dingd.cn/api/check_update
 - 下载页：https://ai.dingd.cn/download
